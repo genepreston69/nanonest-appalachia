@@ -673,7 +673,7 @@ footer p{color:var(--ink-soft);font-size:.9rem}
         <div class="email-row">
           <a class="email" href="tel:+17404516266" aria-label="Call 740-451-6266">740-451-NANO <span style="font-weight:600;color:var(--ink-soft);white-space:nowrap">(740-451-6266)</span></a>
         </div>
-        <p class="contact-meta">Eric, NanoNest Appalachia</p>
+        <p class="contact-meta">Patrick, NanoNest Appalachia</p>
       </div>
     </div>
     <form id="contact-form" novalidate>
@@ -695,7 +695,7 @@ footer p{color:var(--ink-soft);font-size:.9rem}
         <label for="f-units">Homes needed<input id="f-units" name="units" inputmode="numeric" placeholder="e.g. 1, or 10 to 20"></label>
       </div>
       <label for="f-msg">Your project<textarea id="f-msg" name="message" placeholder="Location, timeline, and what you need"></textarea></label>
-      <button class="btn btn-primary" type="submit">Email Eric</button>
+      <button class="btn btn-primary" type="submit">Email Patrick</button>
       <p class="form-note">This opens your email app with your details filled in. If nothing opens, write to patrick@nanonestappalachia.com or call 740-451-6266.</p>
       <p class="form-status" id="form-status" role="status"></p>
     </form>
@@ -729,11 +729,11 @@ footer p{color:var(--ink-soft);font-size:.9rem}
   f.addEventListener("submit",function(e){
     e.preventDefault();
     var v=function(id){return document.getElementById(id).value.trim()};
-    if(!v("f-name")){st.textContent="Please add your name so Eric knows who to reply to.";document.getElementById("f-name").focus();return}
+    if(!v("f-name")){st.textContent="Please add your name so Patrick knows who to reply to.";document.getElementById("f-name").focus();return}
     var subject="NanoNest Appalachia inquiry: "+v("f-type")+(v("f-org")?" ("+v("f-org")+")":"");
     var body="Name: "+v("f-name")+"\nOrganization: "+v("f-org")+"\nI'm a: "+v("f-type")+"\nHomes needed: "+v("f-units")+"\n\n"+v("f-msg");
     window.location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
-    st.textContent="Your email app should open with a draft to Eric. If it didn't, write to "+EMAIL+".";
+    st.textContent="Your email app should open with a draft to Patrick. If it didn't, write to "+EMAIL+".";
   });
 })();
 </script>
